@@ -1,5 +1,8 @@
 # Assignment 2 - Project Report
 
+## Video Walkthrough
+[Watch the Loom Video](https://www.loom.com/share/e899cceabcfe47718cd5e153ceac54ab)
+
 ## Issues Identified & Fixed
 1.  **Apify Actor Limitation**: The original workflow relied on a Paid Apify Actor which was inaccessible.
     *   **Fix**: Pivoted to `Upwork-Automation-RSS.json` which uses Upwork's free RSS feed. This ensures the workflow is sustainable and cost-effective.
